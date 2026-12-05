@@ -1,0 +1,10 @@
+{
+  "billingMode": "FREE_LAUNCH",
+  "minSupportedVersionCode": 1,
+  "noticeId": "launch-2026-01",
+  "noticeTitle": "Acceso gratuito de lanzamiento",
+  "noticeMessage": "FlightOps es totalmente gratuito durante esta fase de lanzamiento. Si en el futuro pasa a modalidad de suscripción, se avisará con antelación e incluirá 1 mes de prueba gratis. Tus operaciones y documentos nunca se perderán.",
+  "effectiveDate": "",
+  "monthlyPriceLabel": "4,00 €/mes",
+  "storeUrl": "https://play.google.com/store/apps/details?id=com.flightops.app"
+}
